@@ -7,6 +7,7 @@
 -- =====================
 -- Customers
 -- =====================
+DROP TABLE IF EXISTS customers CASCADE;
 CREATE TABLE customers (
     customer_id VARCHAR(50),
     customer_unique_id VARCHAR(50),
@@ -18,6 +19,7 @@ CREATE TABLE customers (
 -- =====================
 -- Sellers
 -- =====================
+DROP TABLE IF EXISTS sellers CASCADE;
 CREATE TABLE sellers (
     seller_id VARCHAR(50),
     seller_zip_code_prefix INTEGER,
@@ -28,6 +30,7 @@ CREATE TABLE sellers (
 -- =====================
 -- Products
 -- =====================
+DROP TABLE IF EXISTS products CASCADE;
 CREATE TABLE products (
     product_id VARCHAR(50),
     product_category_name VARCHAR(100),
@@ -43,6 +46,7 @@ CREATE TABLE products (
 -- =====================
 -- Orders
 -- =====================
+DROP TABLE IF EXISTS orders CASCADE;
 CREATE TABLE orders (
     order_id VARCHAR(50),
     customer_id VARCHAR(50),
@@ -57,6 +61,7 @@ CREATE TABLE orders (
 -- =====================
 -- Order Items
 -- =====================
+DROP TABLE IF EXISTS order_items CASCADE;
 CREATE TABLE order_items (
     order_id VARCHAR(50),
     order_item_id INTEGER,
@@ -70,6 +75,7 @@ CREATE TABLE order_items (
 -- =====================
 -- Order Payments
 -- =====================
+DROP TABLE IF EXISTS order_payments CASCADE;
 CREATE TABLE order_payments (
     order_id VARCHAR(50),
     payment_sequential INTEGER,
@@ -81,6 +87,7 @@ CREATE TABLE order_payments (
 -- =====================
 -- Order Reviews
 -- =====================
+DROP TABLE IF EXISTS order_reviews CASCADE;
 CREATE TABLE order_reviews (
     review_id VARCHAR(50),
     order_id VARCHAR(50),
@@ -94,6 +101,7 @@ CREATE TABLE order_reviews (
 -- =====================
 -- Geolocation
 -- =====================
+DROP TABLE IF EXISTS geolocation CASCADE;
 CREATE TABLE geolocation (
     geolocation_zip_code_prefix INTEGER,
     geolocation_lat DOUBLE PRECISION,
@@ -105,6 +113,7 @@ CREATE TABLE geolocation (
 -- =====================
 -- Product Category Translation
 -- =====================
+DROP TABLE IF EXISTS product_category_translation CASCADE;
 CREATE TABLE product_category_translation (
     product_category_name VARCHAR(100),
     product_category_name_english VARCHAR(100)
